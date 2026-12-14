@@ -15,6 +15,7 @@ rules:
     type: domain
     sources:
       - https://raw.githubusercontent.com/Charles3579/proxy-rules/refs/heads/release/direct-domain.txt
+      - https://raw.githubusercontent.com/Charles3579/derp-rules/refs/heads/release/HostName.txt
       - https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/refs/heads/master/accelerated-domains.china.conf
       - https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/refs/heads/master/apple.china.conf
     exclusions:
@@ -83,6 +84,7 @@ rules:
       - https://raw.githubusercontent.com/Charles1359/ip-harvester/refs/heads/release/IPv4.txt
       - https://raw.githubusercontent.com/Charles1359/ip-harvester-2/refs/heads/release/IPv4.txt
       - https://raw.githubusercontent.com/Charles1359/wechat-ip/refs/heads/release/wechat-ip-4.txt
+      - https://raw.githubusercontent.com/Charles3579/derp-rules/refs/heads/release/IPv4.txt
       - https://raw.githubusercontent.com/gaoyifan/china-operator-ip/refs/heads/ip-lists/china.txt
       - https://raw.githubusercontent.com/17mon/china_ip_list/refs/heads/master/china_ip_list.txt
     exclusions: []
@@ -94,5 +96,6 @@ rules:
       - https://raw.githubusercontent.com/Charles1359/ip-harvester/refs/heads/release/IPv6.txt
       - https://raw.githubusercontent.com/Charles1359/ip-harvester-2/refs/heads/release/IPv6.txt
       - https://raw.githubusercontent.com/Charles1359/wechat-ip/refs/heads/release/wechat-ip-6.txt
+      - https://raw.githubusercontent.com/Charles3579/derp-rules/refs/heads/release/IPv6.txt
       - https://raw.githubusercontent.com/gaoyifan/china-operator-ip/refs/heads/ip-lists/china6.txt
     exclusions: []
